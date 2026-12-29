@@ -65,7 +65,7 @@ def create_session(
         value=session_id,
         httponly=True,
         secure=SETTINGS.IN_PROD,
-        samesite="lax",
+        samesite="none",
         max_age=SESSION_TTL,
         path="/",
     )

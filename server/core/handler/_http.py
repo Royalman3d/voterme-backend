@@ -12,7 +12,7 @@ def _set_refresh_cookie(response: Response, token: str) -> None:
         value=token,
         httponly=True,
         secure=SETTINGS.IN_PROD,
-        samesite="lax" if SETTINGS.IN_PROD else "strict",
+        samesite="none",
         max_age=SETTINGS.REFRESH_MAX_AGE,
         path="/"
     )
