@@ -27,6 +27,9 @@ app = FastAPI(
     title="VoterMe API",
     version="0.1.0",
     lifespan=lifespan,
+    docs_url=None if SETTINGS.IN_PROD else "/docs",
+    redoc_url=None if SETTINGS.IN_PROD else "/redoc",
+    openapi_url=None if SETTINGS.IN_PROD else "/openapi.json",
 )
 
 # Exception handlers
